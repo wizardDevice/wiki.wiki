@@ -1,2 +1,3 @@
 Служит для взаимодействия с флеш-картой на которой могут быть записаны, звуки, настройки, производится запись логов и т. д.
 Обычно физически связан с аудио модулем.
+![](https://raw.githubusercontent.com/wizardDevice/wiki/master/images/thumb/004.jpg?token=3463290__eyJzY29wZSI6IlJhd0Jsb2I6d2l6YXJkRGV2aWNlL3dpa2kvbWFzdGVyL2ltYWdlcy90aHVtYi8wMDQuanBnIiwiZXhwaXJlcyI6MTQwMDYyODMwNn0%3D--fd221b8b39cd7143b936b9755c9576693b761986)
