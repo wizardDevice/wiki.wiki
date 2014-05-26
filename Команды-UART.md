@@ -25,6 +25,7 @@
      !AM [data] - Audio Modul Error ошибка аудио модуля данные ошибки [data]
      !GPS [data] - GPS Modul Error ошибка GPS модуля данные ошибки [data]
      >[data] - передать [data] как исходящие
+     D[data] - считанные данные из файла
 
 ### Исходящие
 
@@ -54,6 +55,8 @@
      IF[0-255][0-255][0-255] - Illumination flash показать вспышку по цветам[R][G][B]
      IO - Illumination off выключить иллюминацию
      <[data] - записать в лог файл
+     R[0-255][0-0xFFFFFFFF][0-0xFFFF] - Read прочитать из файла [file] данные от [старт] длинной [size]
+     W[0-255][0-0xFFFFFFFF][data] - Write записать в файл [file] данные [data] начиная от [старт]
 
 ### Внешние (переданные по serial основному модулю)
 
@@ -65,3 +68,4 @@
      SI(magic_id) - Send impact отправить магию (magic_id) на себя
      TS(user_id) - Target Set установить цель (user_id)
      TR - Target Remove сбросить цель
+     R(file)(start)(size) - Read прочитать из файла (file) данные от (старт) длинной (size)
