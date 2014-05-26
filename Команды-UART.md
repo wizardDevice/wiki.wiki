@@ -64,3 +64,4 @@
      SM(magic_id) - Send magic отправить магию (magic_id) на всех
      SI(magic_id) - Send impact отправить магию (magic_id) на себя
      TS(user_id) - Target Set установить цель (user_id)
+     TR - Target Remove сбросить цель
