@@ -4,6 +4,7 @@
      ST - Set Time время GPS
      SD - Set Date дата GPS
      SS - Set Satelites количество видимых спутников GPS
+     SM[user_id][group_id][magic_id][value][time] - Send magic отправить магию на [user_id][group_id], заклинание [magic_id] с силой [value] (если 0 то сила по умолчанию) и время действия [time]
      GO - Get Offset запрос часового пояса
      GUP - Get User Params запрос параметров пользователя
      GU[0-9] - Get User Parameter[0-9] запрос определенного параметра
@@ -18,8 +19,8 @@
           5 - илюминация
           6 - електростимулятор
           7 - SD карты
-     MD(0-7) - Modul Deactive Деактивация модуля (0-7)
-     AI[side][magic_id] - Action Impact эффект заклинания [magic_id] пришедшего по IR каналу. [side] это номер датчика который подвергся атаке
+     MD(0-7) - Modul Deactive Дезактивация модуля (0-7)
+     AI[side][user_id][magic_id] - Action Impact эффект заклинания [magic_id] пришедшего по IR каналу от [user_id]. [side] это номер датчика который подвергся атаке
      !(0-7)[data] - Modul Error ошибка модуля [0-7] данные ошибки [data]
      !AM [data] - Audio Modul Error ошибка аудио модуля данные ошибки [data]
      !GPS [data] - GPS Modul Error ошибка GPS модуля данные ошибки [data]
@@ -60,3 +61,6 @@
      ML - Module List выводит состояние модулей
      MR - Module Reset пере-инициализирует все модули (обнуляет состояние модулей и отправляет MCA)
      L - прочитать лог файл
+     SM(magic_id) - Send magic отправить магию (magic_id) на всех
+     SI(magic_id) - Send impact отправить магию (magic_id) на себя
+     TS(user_id) - Target Set установить цель (user_id)
