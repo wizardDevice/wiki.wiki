@@ -63,4 +63,4 @@
      L - прочитать лог файл
      SM(magic_id) - Send magic отправить магию (magic_id) на всех
      SI(magic_id) - Send impact отправить магию (magic_id) на себя
-     TS(user_id) - Target Set установить цель (user_id)
+     ST(user_id) - Target Set установить цель (user_id)
