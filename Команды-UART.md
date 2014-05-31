@@ -37,7 +37,7 @@
      Si(group_id)(player_id) - Set Identification установить свою идентификацию (group_id) и (player_id) если [0][0] то выключена
      SB[delay][group_id][magic_id] - Set Blink установить IR излучатель [delay] интервал излучения в с. [group_id] группа на которую направленно [magic_id] магическое воздействие
      SF[group_id][magic_id] - Set Flash произвести IR вспышку. [group_id] группа на которую направленно [magic_id] магическое воздействие
-     AI[user_id][magic_id][param][el][damage] - Action Impact в нас попало заклинание
+     AI[user_id][magic_id][value][distance] - Action Impact в нас попало заклинание
      AE[magic_id][param][el][damage][time] - Action Effect мы ощущаем длительное заклинание
      AM[0-255] - Action Magic [0-255] эфект от магического воздействия которое на нас наложили
      AS[0-255] - Action Self [0-255] эфект при кастовании магического воздействия
