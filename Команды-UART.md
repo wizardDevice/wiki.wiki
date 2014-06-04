@@ -59,6 +59,8 @@
      <[data] - записать в лог файл
      R[0-255][0-0xFFFFFFFF][0-0xFFFF] - Read прочитать из файла [file] данные от [старт] длинной [size]
      W[0-255][0-0xFFFFFFFF][data] - Write записать в файл [file] данные [data] начиная от [старт]
+     UD - User Dead Игрок умер
+     UR - User Reserection Игрок ожил
 
 ### Внешние (переданные по serial основному модулю)
 
