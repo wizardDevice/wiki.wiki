@@ -62,6 +62,8 @@
      W[0-255][0-0xFFFFFFFF][data] - Write записать в файл [file] данные [data] начиная от [старт]
      UD[user_id] - User Dead Игрок убит user_id
      UR - User Reserection Игрок ожил
+     UK[user_id] - User Kill Игрок убил user_id
+     UH[user_id][damage] - User Hit Игрок ударил user_id на damage урона
 
 ### Внешние (переданные по serial основному модулю)
 
