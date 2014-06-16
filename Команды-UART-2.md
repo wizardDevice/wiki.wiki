@@ -54,6 +54,7 @@
      32[3] - IF[0-255][0-255][0-255] - Illumination flash показать вспышку по цветам[R][G][B]
      33[0] - IO - Illumination off выключить иллюминацию
      1[?] - <[data] - записать в лог файл
+     2[4] - M[mem][FPS] - свободная память и FPS
      7[7] - R[0-255][0-0xFFFFFFFF][0-0xFFFF] - Read прочитать из файла [file] данные от [старт] длинной [size]
      6[5+?] - W[0-255][0-0xFFFFFFFF][data] - Write записать в файл [file] данные [data] начиная от [старт]
      40[2] - UD[user_id] - User Dead Игрок убит user_id
