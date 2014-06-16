@@ -34,7 +34,7 @@
      110[5] - SB[delay][group_id][magic_id] - Set Blink установить IR излучатель [delay] интервал излучения в с. [group_id] группа на которую направленно [magic_id] магическое воздействие
      111[4] - SF[group_id][magic_id] - Set Flash произвести IR вспышку. [group_id] группа на которую направленно [magic_id] магическое воздействие
      51[8] - AI[user_id][magic_id][value][distance] - Action Impact в нас попало заклинание
-     52[6] - AE[magic_id][param][el][damage] - Action Effect мы ощущаем длительное заклинание
+     52[8] - AE[magic_id][param][el][damage] - Action Effect мы ощущаем длительное заклинание
      53[1] - AM[0-255] - Action Magic [0-255] эфект от магического воздействия которое на нас наложили
      54[1] - AS[0-255] - Action Self [0-255] эфект при кастовании магического воздействия
      55[1] - AV[0-255] - Action Vibro задействовать вибрацию [0-255]*4 ms
@@ -71,5 +71,5 @@
      112[2] - SM(magic_id) - Send magic отправить магию (magic_id) на всех
      113[2] - SI(magic_id) - Send impact отправить магию (magic_id) на себя
      114[2] - TS(user_id) - Target Set установить цель (user_id)
-     115[2] - TR - Target Remove сбросить цель
+     115[0] - TR - Target Remove сбросить цель
      R(file)(start)(size) - Read прочитать из файла (file) данные от (старт) длинной (size)
