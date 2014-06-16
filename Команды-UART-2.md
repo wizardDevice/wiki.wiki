@@ -58,9 +58,9 @@
      7[7] - R[0-255][0-0xFFFFFFFF][0-0xFFFF] - Read прочитать из файла [file] данные от [старт] длинной [size]
      6[5+?] - W[0-255][0-0xFFFFFFFF][data] - Write записать в файл [file] данные [data] начиная от [старт]
      40[2] - UD[user_id] - User Dead Игрок убит user_id
-     40[0] - UR - User Reserection Игрок ожил
-     40[2] - UK[user_id] - User Kill Игрок убил user_id
-     40[4] - UH[user_id][damage] - User Hit Игрок ударил user_id на damage урона
+     41[0] - UR - User Reserection Игрок ожил
+     42[2] - UK[user_id] - User Kill Игрок убил user_id
+     43[4] - UH[user_id][damage] - User Hit Игрок ударил user_id на damage урона
 
 ### Внешние (переданные по serial основному модулю)
 
