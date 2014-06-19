@@ -27,6 +27,8 @@
      3[?] - ! - Ошибка модуля
      4[?] - * - Отладка
      5[?] - ^ - передать как входящие данные от exSerial
+     60[0] - LI - Lib elements Запросить все элементы библиотеки
+     61[2] - LL[magic_id] - Lib Load Запросить один элемент
 
 ### Исходящие
 
@@ -64,6 +66,7 @@
      41[0] - UR - User Reserection Игрок ожил
      42[2] - UK[user_id] - User Kill Игрок убил user_id
      43[4] - UH[user_id][damage] - User Hit Игрок ударил user_id на damage урона
+     62[19] - LD[magic_id][type][groupId][param][element][value][defender][manna][mannaParam][castEffect][magicEffect][proc] Lib Data Данные из библиотеки
 
 ### Внешние (переданные по serial основному модулю)
 
@@ -139,9 +142,9 @@
      57. -
      58. -
      59. -
-     60. -
-     61. -
-     62. -
+     60. 0 - LI
+     61. 2 - LL[magic_id]
+     62. 19 - LD[magic_id][type][groupId][param][element][value][defender][manna][mannaParam][castEffect][magicEffect][proc]
      63. -
      64. -
      65. -
