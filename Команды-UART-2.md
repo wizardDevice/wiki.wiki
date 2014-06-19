@@ -144,7 +144,7 @@
      59. -
      60. 0 - LI
      61. 2 - LL[magic_id]
-     62. 19 - LD[magic_id][type][groupId][param][element][value][defender][manna][mannaParam][castEffect][magicEffect][proc]
+     62. 21 - LD[magic_id][type][groupId][param][element][value][defender][manna][mannaParam][range][castEffect][magicEffect][proc]
      63. -
      64. -
      65. -
