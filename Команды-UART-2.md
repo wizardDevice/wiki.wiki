@@ -27,7 +27,7 @@
      3[?] - ! - Ошибка модуля
      4[?] - * - Отладка
      5[?] - ^ - передать как входящие данные от exSerial
-     60[0] - LI - Lib elements Запросить все элементы библиотеки
+     60[1] - LI[count] - Lib elements Запросить [count] элементов библиотеки
      61[2] - LL[magic_id] - Lib Load Запросить один элемент
 
 ### Исходящие
@@ -142,7 +142,7 @@
      57. -
      58. -
      59. -
-     60. 0 - LI
+     60. 1 - LI[count]
      61. 2 - LL[magic_id]
      62. 21 - LD[magic_id][type][groupId][param][element][value][defender][manna][mannaParam][range][castEffect][magicEffect][proc]
      63. -
