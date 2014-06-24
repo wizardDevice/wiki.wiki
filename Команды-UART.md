@@ -10,6 +10,7 @@
      151[0] - GUP - Get User Params запрос параметров пользователя
      152[1] - GU[0-9] - Get User Parameter[0-9] запрос определенного параметра
      153[0] - GI - Get Identification запрос идентификации для отображения IR
+     156[0] - GN - Get Name запрос имени пользователя
 
      10[1] - MA(0-7) - Modul Active Активация модуля (0-7)
           0 - основной
@@ -38,6 +39,7 @@
      109[4] - SI[group_id][player_id] - Set Identification установить свою идентификацию [group_id] и [player_id] если [0][0] то выключена
      110[5] - SB[delay][group_id][magic_id] - Set Blink установить IR излучатель [delay] интервал излучения в с. [group_id] группа на которую направленно [magic_id] магическое воздействие
      111[4] - SF[group_id][magic_id] - Set Flash произвести IR вспышку. [group_id] группа на которую направленно [magic_id] магическое воздействие
+     116[20] - SN[name] - Set user name возвращает имя пользователя
      51[8] - AI[user_id][magic_id][value][distance] - Action Impact в нас попало заклинание
      52[8] - AE[magic_id][param][el][damage] - Action Effect мы ощущаем длительное заклинание
      53[1] - AM[0-255] - Action Magic [0-255] эфект от магического воздействия которое на нас наложили
@@ -198,7 +200,7 @@
      113. 2 - SI[magic_id]
      114. 2 - TS[user_id]
      115. 0 - TR
-     116. -
+     116. 20 - SN[name]
      117. -
      118. -
      119. -
@@ -238,3 +240,4 @@
      153. 0 - GI
      154. 0 - GP
      155. 0 - GS
+     156. 0 - GN
