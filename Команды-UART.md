@@ -30,6 +30,8 @@
      5[?] - ^ - передать как входящие данные от exSerial
      60[1] - LI[count] - Lib elements Запросить [count] элементов библиотеки
      61[2] - LL[magic_id] - Lib Load Запросить один элемент
+     16[1] - CR[true/false] - Card Respond Ответ есть ли SD карта
+     17[2] - FR[file_id][true/false] - File respond Ответ есть ли файл [file_id]
 
 ### Исходящие
 
@@ -69,6 +71,8 @@
      42[2] - UK[user_id] - User Kill Игрок убил user_id
      43[4] - UH[user_id][damage] - User Hit Игрок ударил user_id на damage урона
      62[19] - LD[magic_id][type][groupId][param][element][value][defender][manna][mannaParam][castEffect][magicEffect][proc] Lib Data Данные из библиотеки
+     18[0] - CC - Card Check Запрос состояния SD карты
+     19[1] - FC[file_id] - File check Запрос есть ли файл [file_id]
 
 ### Внешние (переданные по serial основному модулю)
 
@@ -100,10 +104,10 @@
      13. 1 - MC[0-7]
      14. 0 - ML
      15. 0 - MR
-     16. -
-     17. -
-     18. -
-     19. -
+     16. 1 - CR
+     17. 2 - FR
+     18. 0 - CC
+     19. 1 - FC
      20. ? - P[data]
      21. 0 - P>
      22. -
