@@ -30,8 +30,6 @@
      5[?] - ^ - передать как входящие данные от exSerial
      60[1] - LI[count] - Lib elements Запросить [count] элементов библиотеки
      61[2] - LL[magic_id] - Lib Load Запросить один элемент
-     16[1] - CR[true/false] - Card Respond Ответ есть ли SD карта
-     17[2] - FR[file_id][true/false] - File respond Ответ есть ли файл [file_id]
 
 ### Исходящие
 
@@ -104,8 +102,8 @@
      13. 1 - MC[0-7]
      14. 0 - ML
      15. 0 - MR
-     16. 1 - CR
-     17. 2 - FR
+     16. -
+     17. -
      18. 0 - CC
      19. 1 - FC
      20. ? - P[data]
